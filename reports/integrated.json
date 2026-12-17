@@ -1,0 +1,56 @@
+{
+  "healthy": {
+    "count": 30,
+    "success": 30,
+    "violations": 0,
+    "detected": 0,
+    "false_alarms": 0,
+    "failed_fit": 0,
+    "forecast_mm": 1.6196217044840242,
+    "length_mm": 0.0215896349496773,
+    "mass_g": 0.9384885565242873,
+    "gain_error": 7.2921985910008e-14,
+    "drag_error": 1.8668004631502377e-05
+  },
+  "direct": {
+    "count": 30,
+    "success": 6,
+    "violations": 17,
+    "detected": 29,
+    "false_alarms": 0,
+    "failed_fit": 0,
+    "length_mm": 0.0215896349496773,
+    "mass_g": 0.9384885565242873,
+    "gain_error": 7.2921985910008e-14,
+    "drag_error": 1.8668004631502377e-05,
+    "detection_delay": 2.1379310344827585
+  },
+  "blind": {
+    "count": 30,
+    "success": 26,
+    "violations": 0,
+    "detected": 30,
+    "false_alarms": 0,
+    "failed_fit": 0,
+    "forecast_mm": 14.69710544974843,
+    "length_mm": 0.0215896349496773,
+    "mass_g": 0.9384885565242873,
+    "gain_error": 7.2921985910008e-14,
+    "drag_error": 1.8668004631502377e-05,
+    "detection_delay": 2.066666666666667
+  },
+  "full": {
+    "count": 30,
+    "success": 27,
+    "violations": 0,
+    "detected": 30,
+    "false_alarms": 0,
+    "failed_fit": 0,
+    "forecast_mm": 3.9776557067871874,
+    "length_mm": 0.0215896349496773,
+    "mass_g": 0.9384885565242873,
+    "gain_error": 7.2921985910008e-14,
+    "drag_error": 1.8668004631502377e-05,
+    "detection_delay": 2.066666666666667
+  }
+}

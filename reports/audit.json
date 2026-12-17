@@ -1,0 +1,1752 @@
+[
+  {
+    "n": 3,
+    "seed": 7200,
+    "error": 0.024542213485264423,
+    "steps": 16,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7201,
+    "error": 0.026396667815548926,
+    "steps": 2,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7202,
+    "error": 0.028336990977971904,
+    "steps": 4,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7203,
+    "error": 0.02717623441433965,
+    "steps": 19,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7204,
+    "error": 0.027310293037206012,
+    "steps": 21,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7205,
+    "error": 0.02761420998434861,
+    "steps": 7,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7206,
+    "error": 0.021950323516178965,
+    "steps": 11,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7207,
+    "error": 0.0286917102969423,
+    "steps": 16,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7208,
+    "error": 0.029098073014957423,
+    "steps": 9,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7209,
+    "error": 0.02074019339503738,
+    "steps": 7,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7210,
+    "error": 0.01985188035661672,
+    "steps": 3,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7211,
+    "error": 0.03215236000423653,
+    "steps": 13,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7212,
+    "error": 0.0341492736429815,
+    "steps": 21,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7213,
+    "error": 0.023197322372569905,
+    "steps": 30,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7214,
+    "error": 0.022990329241348608,
+    "steps": 18,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7215,
+    "error": 0.01505603855660638,
+    "steps": 2,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7216,
+    "error": 0.014913423702145233,
+    "steps": 12,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7217,
+    "error": 0.026655391039173686,
+    "steps": 17,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7218,
+    "error": 0.016371618735933288,
+    "steps": 4,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7219,
+    "error": 0.013289824607858804,
+    "steps": 13,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7220,
+    "error": 0.022625087539834304,
+    "steps": 34,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7221,
+    "error": 0.02195773238228253,
+    "steps": 5,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7222,
+    "error": 0.025759739240468354,
+    "steps": 18,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7223,
+    "error": 0.03398844320947177,
+    "steps": 20,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7224,
+    "error": 0.022020804124542347,
+    "steps": 5,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7225,
+    "error": 0.017834263574949046,
+    "steps": 9,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7226,
+    "error": 0.03100301366763661,
+    "steps": 5,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7227,
+    "error": 0.034544147441426816,
+    "steps": 7,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7228,
+    "error": 0.029593259156226882,
+    "steps": 10,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7229,
+    "error": 0.027722961468844846,
+    "steps": 9,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7230,
+    "error": 0.014861684283776218,
+    "steps": 25,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7231,
+    "error": 0.026635407658850294,
+    "steps": 6,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7232,
+    "error": 0.016851065783739915,
+    "steps": 7,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7233,
+    "error": 0.023343512984402303,
+    "steps": 18,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7234,
+    "error": 0.023999371126282282,
+    "steps": 8,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7235,
+    "error": 0.026821326559212127,
+    "steps": 25,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7236,
+    "error": 0.02174696934688257,
+    "steps": 26,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7237,
+    "error": 0.028506755429106866,
+    "steps": 38,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7238,
+    "error": 0.021073424096216258,
+    "steps": 8,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7239,
+    "error": 0.03077060913206821,
+    "steps": 33,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7240,
+    "error": 0.03219176916938013,
+    "steps": 9,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7241,
+    "error": 0.024122891629881786,
+    "steps": 50,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7242,
+    "error": 0.026494235468987846,
+    "steps": 10,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7243,
+    "error": 0.024080995239196407,
+    "steps": 12,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7244,
+    "error": 0.03445242485091256,
+    "steps": 14,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7245,
+    "error": 0.02344197494133649,
+    "steps": 16,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7246,
+    "error": 0.029451477628250587,
+    "steps": 23,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7247,
+    "error": 0.012219702798998632,
+    "steps": 36,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7248,
+    "error": 0.019213967374677683,
+    "steps": 12,
+    "result": "Reached"
+  },
+  {
+    "n": 3,
+    "seed": 7249,
+    "error": 0.02207151519599977,
+    "steps": 5,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7200,
+    "error": 0.023952245016667192,
+    "steps": 6,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7201,
+    "error": 0.026293209346888384,
+    "steps": 6,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7202,
+    "error": 0.03476273925812701,
+    "steps": 14,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7203,
+    "error": 0.029590484470776456,
+    "steps": 15,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7204,
+    "error": 0.03153199861201171,
+    "steps": 7,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7205,
+    "error": 0.024902506295905444,
+    "steps": 19,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7206,
+    "error": 0.03199557771375822,
+    "steps": 6,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7207,
+    "error": 0.03353128027903112,
+    "steps": 16,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7208,
+    "error": 0.028855016865219775,
+    "steps": 19,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7209,
+    "error": 0.026057204107108534,
+    "steps": 16,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7210,
+    "error": 0.023305407491364123,
+    "steps": 5,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7211,
+    "error": 0.027091850311860483,
+    "steps": 48,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7212,
+    "error": 0.02630934369026374,
+    "steps": 30,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7213,
+    "error": 0.027462158367366058,
+    "steps": 14,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7214,
+    "error": 0.018755255374926522,
+    "steps": 10,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7215,
+    "error": 0.024246934466772105,
+    "steps": 12,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7216,
+    "error": 0.01692698138922362,
+    "steps": 4,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7217,
+    "error": 0.03394377010801223,
+    "steps": 9,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7218,
+    "error": 0.024646429349533375,
+    "steps": 8,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7219,
+    "error": 0.016031084958926075,
+    "steps": 16,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7220,
+    "error": 0.03195414985037862,
+    "steps": 19,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7221,
+    "error": 0.031997207302992145,
+    "steps": 9,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7222,
+    "error": 0.02597434131301463,
+    "steps": 3,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7223,
+    "error": 0.03403584001446004,
+    "steps": 29,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7224,
+    "error": 0.03292993770106578,
+    "steps": 44,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7225,
+    "error": 0.022936238532065084,
+    "steps": 4,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7226,
+    "error": 0.033626961218174545,
+    "steps": 41,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7227,
+    "error": 0.011679247561047913,
+    "steps": 3,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7228,
+    "error": 0.023873219907237238,
+    "steps": 11,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7229,
+    "error": 0.030112454501593253,
+    "steps": 8,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7230,
+    "error": 0.03454037916228499,
+    "steps": 22,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7231,
+    "error": 0.03360321686677623,
+    "steps": 19,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7232,
+    "error": 0.029840948665096744,
+    "steps": 15,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7233,
+    "error": 0.026937072491706956,
+    "steps": 15,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7234,
+    "error": 0.00484452997109095,
+    "steps": 8,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7235,
+    "error": 0.024196542841292374,
+    "steps": 16,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7236,
+    "error": 0.02153793186480879,
+    "steps": 7,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7237,
+    "error": 0.03311862732213581,
+    "steps": 13,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7238,
+    "error": 0.02846753229078145,
+    "steps": 5,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7239,
+    "error": 0.01972842915530366,
+    "steps": 20,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7240,
+    "error": 0.020951042156566256,
+    "steps": 10,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7241,
+    "error": 0.02573596338052808,
+    "steps": 18,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7242,
+    "error": 0.032454031981864105,
+    "steps": 5,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7243,
+    "error": 0.019687983632421146,
+    "steps": 10,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7244,
+    "error": 0.03040496939815054,
+    "steps": 16,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7245,
+    "error": 0.031827458517348375,
+    "steps": 29,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7246,
+    "error": 0.025551763269925858,
+    "steps": 6,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7247,
+    "error": 0.018645744722912787,
+    "steps": 20,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7248,
+    "error": 0.010445535363474924,
+    "steps": 15,
+    "result": "Reached"
+  },
+  {
+    "n": 4,
+    "seed": 7249,
+    "error": 0.02169633271903135,
+    "steps": 28,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7200,
+    "error": 0.02853257503097794,
+    "steps": 10,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7201,
+    "error": 0.02013270627646144,
+    "steps": 16,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7202,
+    "error": 0.021217545184349026,
+    "steps": 13,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7203,
+    "error": 0.033471423632281894,
+    "steps": 26,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7204,
+    "error": 0.026809711879221643,
+    "steps": 8,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7205,
+    "error": 0.021312234841294297,
+    "steps": 6,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7206,
+    "error": 0.03277625671843333,
+    "steps": 5,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7207,
+    "error": 0.024511050075770396,
+    "steps": 20,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7208,
+    "error": 0.03470750560678258,
+    "steps": 8,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7209,
+    "error": 0.023612014343193426,
+    "steps": 10,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7210,
+    "error": 0.03336803150616747,
+    "steps": 3,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7211,
+    "error": 0.03258613561431672,
+    "steps": 11,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7212,
+    "error": 0.03334239995427701,
+    "steps": 3,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7213,
+    "error": 0.022066325793062294,
+    "steps": 30,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7214,
+    "error": 0.01033591172291844,
+    "steps": 9,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7215,
+    "error": 0.03071280256704029,
+    "steps": 15,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7216,
+    "error": 0.03035404921483823,
+    "steps": 29,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7217,
+    "error": 0.030532877699947572,
+    "steps": 23,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7218,
+    "error": 0.02456580145023163,
+    "steps": 5,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7219,
+    "error": 0.03354605488528913,
+    "steps": 14,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7220,
+    "error": 0.034377755464599154,
+    "steps": 12,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7221,
+    "error": 0.02722366609493378,
+    "steps": 5,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7222,
+    "error": 0.025389139475385777,
+    "steps": 8,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7223,
+    "error": 0.023152113043447355,
+    "steps": 10,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7224,
+    "error": 0.027343404682372664,
+    "steps": 19,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7225,
+    "error": 0.014856431102029537,
+    "steps": 4,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7226,
+    "error": 0.02480657307630598,
+    "steps": 23,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7227,
+    "error": 0.029172785436826477,
+    "steps": 5,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7228,
+    "error": 0.031189419446262995,
+    "steps": 33,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7229,
+    "error": 0.025619593295334638,
+    "steps": 5,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7230,
+    "error": 0.030199217359810283,
+    "steps": 24,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7231,
+    "error": 0.03358022947409705,
+    "steps": 7,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7232,
+    "error": 0.029165478892335013,
+    "steps": 28,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7233,
+    "error": 0.03350010649473017,
+    "steps": 8,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7234,
+    "error": 0.02720324521107209,
+    "steps": 7,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7235,
+    "error": 0.031298082935665245,
+    "steps": 47,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7236,
+    "error": 0.027650548561398952,
+    "steps": 20,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7237,
+    "error": 0.02065302147789118,
+    "steps": 22,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7238,
+    "error": 0.01844545646184998,
+    "steps": 12,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7239,
+    "error": 0.028472544517475825,
+    "steps": 6,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7240,
+    "error": 0.02810249938253956,
+    "steps": 4,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7241,
+    "error": 0.3674784313966167,
+    "steps": 60,
+    "result": "Timeout"
+  },
+  {
+    "n": 5,
+    "seed": 7242,
+    "error": 0.03131949390060014,
+    "steps": 5,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7243,
+    "error": 0.02945791605532938,
+    "steps": 10,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7244,
+    "error": 0.03346642311348621,
+    "steps": 13,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7245,
+    "error": 0.02529465967331898,
+    "steps": 27,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7246,
+    "error": 0.03459481006901881,
+    "steps": 18,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7247,
+    "error": 0.019044660304801175,
+    "steps": 12,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7248,
+    "error": 0.029305125565733378,
+    "steps": 14,
+    "result": "Reached"
+  },
+  {
+    "n": 5,
+    "seed": 7249,
+    "error": 0.015611880322996206,
+    "steps": 6,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7200,
+    "error": 0.06061071667201007,
+    "steps": 60,
+    "result": "Timeout"
+  },
+  {
+    "n": 6,
+    "seed": 7201,
+    "error": 0.025851759342159764,
+    "steps": 15,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7202,
+    "error": 0.02620550864291353,
+    "steps": 11,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7203,
+    "error": 0.028648883924655918,
+    "steps": 12,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7204,
+    "error": 0.029774137756024926,
+    "steps": 24,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7205,
+    "error": 0.0311892191379387,
+    "steps": 14,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7206,
+    "error": 0.01966988880118763,
+    "steps": 9,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7207,
+    "error": 0.1800287745886651,
+    "steps": 60,
+    "result": "Timeout"
+  },
+  {
+    "n": 6,
+    "seed": 7208,
+    "error": 0.0302074575123753,
+    "steps": 19,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7209,
+    "error": 0.03011154916449984,
+    "steps": 14,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7210,
+    "error": 0.014004076136593687,
+    "steps": 8,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7211,
+    "error": 0.028017624514294903,
+    "steps": 41,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7212,
+    "error": 0.028836071192332214,
+    "steps": 24,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7213,
+    "error": 0.033505689148310834,
+    "steps": 16,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7214,
+    "error": 0.1588179290479838,
+    "steps": 60,
+    "result": "Timeout"
+  },
+  {
+    "n": 6,
+    "seed": 7215,
+    "error": 0.020254897413313887,
+    "steps": 8,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7216,
+    "error": 0.02508908607356357,
+    "steps": 15,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7217,
+    "error": 0.026967531859675518,
+    "steps": 7,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7218,
+    "error": 0.021424599295357814,
+    "steps": 5,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7219,
+    "error": 0.0348948593105123,
+    "steps": 18,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7220,
+    "error": 0.02251277191539467,
+    "steps": 11,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7221,
+    "error": 0.03136386211028326,
+    "steps": 25,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7222,
+    "error": 0.032258484614093814,
+    "steps": 20,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7223,
+    "error": 0.03369056516807816,
+    "steps": 16,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7224,
+    "error": 0.028088305278364978,
+    "steps": 5,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7225,
+    "error": 0.030362177853993217,
+    "steps": 8,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7226,
+    "error": 0.03396678758825986,
+    "steps": 24,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7227,
+    "error": 0.02377635801703329,
+    "steps": 7,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7228,
+    "error": 0.028474540092995947,
+    "steps": 27,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7229,
+    "error": 0.03488929173083969,
+    "steps": 7,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7230,
+    "error": 0.03231381993164994,
+    "steps": 53,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7231,
+    "error": 0.02551846397776493,
+    "steps": 5,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7232,
+    "error": 0.028325622698584654,
+    "steps": 31,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7233,
+    "error": 0.03214216371272495,
+    "steps": 6,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7234,
+    "error": 0.029088670747663473,
+    "steps": 7,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7235,
+    "error": 0.03138011871078633,
+    "steps": 43,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7236,
+    "error": 0.018789025506558185,
+    "steps": 19,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7237,
+    "error": 0.021796690849444602,
+    "steps": 27,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7238,
+    "error": 0.032943916703843786,
+    "steps": 8,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7239,
+    "error": 0.023708257528510412,
+    "steps": 4,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7240,
+    "error": 0.022089824965462385,
+    "steps": 8,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7241,
+    "error": 0.02378483508598365,
+    "steps": 10,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7242,
+    "error": 0.03371803276313556,
+    "steps": 14,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7243,
+    "error": 0.03496930944357638,
+    "steps": 40,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7244,
+    "error": 0.027432898497022358,
+    "steps": 13,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7245,
+    "error": 0.08221001374440276,
+    "steps": 60,
+    "result": "Timeout"
+  },
+  {
+    "n": 6,
+    "seed": 7246,
+    "error": 0.029485179976205114,
+    "steps": 14,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7247,
+    "error": 0.024793625948422195,
+    "steps": 42,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7248,
+    "error": 0.010516251731450788,
+    "steps": 17,
+    "result": "Reached"
+  },
+  {
+    "n": 6,
+    "seed": 7249,
+    "error": 0.034040217570912995,
+    "steps": 17,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7200,
+    "error": 0.03191827780533677,
+    "steps": 9,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7201,
+    "error": 0.03011367453383743,
+    "steps": 7,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7202,
+    "error": 0.019751134903223003,
+    "steps": 5,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7203,
+    "error": 0.019780705727336173,
+    "steps": 6,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7204,
+    "error": 0.028011898231177067,
+    "steps": 10,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7205,
+    "error": 0.034507828872334764,
+    "steps": 11,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7206,
+    "error": 0.030476893962175945,
+    "steps": 4,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7207,
+    "error": 0.02736489709953579,
+    "steps": 10,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7208,
+    "error": 0.03153648729168094,
+    "steps": 15,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7209,
+    "error": 0.024447143087796,
+    "steps": 29,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7210,
+    "error": 0.02887524147684633,
+    "steps": 14,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7211,
+    "error": 0.2866505706067144,
+    "steps": 60,
+    "result": "Timeout"
+  },
+  {
+    "n": 7,
+    "seed": 7212,
+    "error": 0.026189740619666002,
+    "steps": 4,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7213,
+    "error": 0.031084123716963064,
+    "steps": 13,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7214,
+    "error": 0.02824968189068168,
+    "steps": 7,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7215,
+    "error": 0.031886782873086494,
+    "steps": 3,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7216,
+    "error": 0.010182071433614296,
+    "steps": 20,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7217,
+    "error": 0.03287013450010595,
+    "steps": 17,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7218,
+    "error": 0.020647931377273384,
+    "steps": 2,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7219,
+    "error": 0.030681817171983018,
+    "steps": 10,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7220,
+    "error": 0.026541949501827908,
+    "steps": 4,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7221,
+    "error": 0.03166840090983223,
+    "steps": 17,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7222,
+    "error": 0.033661587834556035,
+    "steps": 3,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7223,
+    "error": 0.1668334985089632,
+    "steps": 60,
+    "result": "Timeout"
+  },
+  {
+    "n": 7,
+    "seed": 7224,
+    "error": 0.027718258195826465,
+    "steps": 18,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7225,
+    "error": 0.021070295401835443,
+    "steps": 9,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7226,
+    "error": 0.02809478387258655,
+    "steps": 19,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7227,
+    "error": 0.007754925979478721,
+    "steps": 1,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7228,
+    "error": 0.023476938874905342,
+    "steps": 16,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7229,
+    "error": 0.026441261043629257,
+    "steps": 3,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7230,
+    "error": 0.031984732677176615,
+    "steps": 26,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7231,
+    "error": 0.030219768586871174,
+    "steps": 20,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7232,
+    "error": 0.025721646545892287,
+    "steps": 24,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7233,
+    "error": 0.030409805604940675,
+    "steps": 7,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7234,
+    "error": 0.02953730224053472,
+    "steps": 20,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7235,
+    "error": 0.20252480613452684,
+    "steps": 60,
+    "result": "Timeout"
+  },
+  {
+    "n": 7,
+    "seed": 7236,
+    "error": 0.022295545464274015,
+    "steps": 11,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7237,
+    "error": 0.020927736667305886,
+    "steps": 10,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7238,
+    "error": 0.03149258884270505,
+    "steps": 23,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7239,
+    "error": 0.025910487085811913,
+    "steps": 7,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7240,
+    "error": 0.03483404812127024,
+    "steps": 13,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7241,
+    "error": 0.07882530180426149,
+    "steps": 60,
+    "result": "Timeout"
+  },
+  {
+    "n": 7,
+    "seed": 7242,
+    "error": 0.025130568681539293,
+    "steps": 11,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7243,
+    "error": 0.03190016280595833,
+    "steps": 39,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7244,
+    "error": 0.02336806985529307,
+    "steps": 17,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7245,
+    "error": 0.11547842727412926,
+    "steps": 60,
+    "result": "Timeout"
+  },
+  {
+    "n": 7,
+    "seed": 7246,
+    "error": 0.026780373139219275,
+    "steps": 6,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7247,
+    "error": 0.017611229452212208,
+    "steps": 17,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7248,
+    "error": 0.02544866116541858,
+    "steps": 11,
+    "result": "Reached"
+  },
+  {
+    "n": 7,
+    "seed": 7249,
+    "error": 0.0304077040526129,
+    "steps": 9,
+    "result": "Reached"
+  }
+]

@@ -1,0 +1,2 @@
+space Reached 0.7200000000000005
+place Placed 8.220000000000883

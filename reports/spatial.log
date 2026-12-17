@@ -1,0 +1,32 @@
+{"run": "spatial", "step": 1, "mse": 0.5873234272003174}
+{"run": "spatial", "step": 101, "mse": 0.05101834237575531}
+{"run": "spatial", "step": 201, "mse": 0.04253782331943512}
+{"run": "spatial", "step": 301, "mse": 0.06002229452133179}
+{"run": "spatial", "step": 401, "mse": 0.035071272403001785}
+{"run": "spatial", "step": 501, "mse": 0.02082342654466629}
+{"run": "spatial", "step": 601, "mse": 0.014701087959110737}
+{"run": "spatial", "step": 701, "mse": 0.018839893862605095}
+{"run": "spatial", "step": 801, "mse": 0.010735559277236462}
+{"run": "spatial", "step": 901, "mse": 0.00804230011999607}
+{"run": "spatial", "step": 1001, "mse": 0.009752263315021992}
+{"run": "spatial", "step": 1101, "mse": 0.008654549717903137}
+{"run": "spatial", "step": 1201, "mse": 0.009601563215255737}
+{"run": "spatial", "step": 1301, "mse": 0.010730073787271976}
+{"run": "spatial", "step": 1401, "mse": 0.01010128203779459}
+{"run": "spatial", "step": 1501, "mse": 0.011771641671657562}
+{"run": "spatial", "step": 1601, "mse": 0.010582645423710346}
+{"run": "spatial", "step": 1701, "mse": 0.006383530795574188}
+{"run": "spatial", "step": 1801, "mse": 0.006643159780651331}
+{"run": "spatial", "step": 1901, "mse": 0.00744879012927413}
+{"run": "spatial", "step": 2001, "mse": 0.007702312432229519}
+{"run": "spatial", "step": 2101, "mse": 0.005901544354856014}
+{"run": "spatial", "step": 2200, "mse": 0.007452837657183409}
+BC 3 0.15
+IK 3 1.0
+random 3 0.0
+BC 4 0.3
+IK 4 1.0
+random 4 0.0
+BC 5 0.15
+IK 5 0.95
+random 5 0.0

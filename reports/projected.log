@@ -1,0 +1,38 @@
+{"run": "first", "step": 1, "mse": 0.45564836263656616}
+{"run": "first", "step": 101, "mse": 0.03658309578895569}
+{"run": "first", "step": 201, "mse": 0.039767470210790634}
+{"run": "first", "step": 301, "mse": 0.019511530175805092}
+{"run": "first", "step": 401, "mse": 0.02225646749138832}
+{"run": "first", "step": 501, "mse": 0.013874610885977745}
+{"run": "first", "step": 601, "mse": 0.016115376725792885}
+{"run": "first", "step": 701, "mse": 0.012472533620893955}
+{"run": "first", "step": 801, "mse": 0.01048055849969387}
+{"run": "first", "step": 901, "mse": 0.00884980708360672}
+{"run": "first", "step": 1001, "mse": 0.005179659929126501}
+{"run": "first", "step": 1101, "mse": 0.004014316014945507}
+{"run": "first", "step": 1201, "mse": 0.009156664833426476}
+{"run": "first", "step": 1301, "mse": 0.006856998428702354}
+{"run": "first", "step": 1401, "mse": 0.0042533776722848415}
+{"run": "first", "step": 1501, "mse": 0.006275650579482317}
+{"run": "first", "step": 1600, "mse": 0.009408672340214252}
+{"run": "corrections", "step": 1, "mse": 0.005784722976386547}
+{"run": "corrections", "step": 101, "mse": 0.005142120644450188}
+{"run": "corrections", "step": 201, "mse": 0.0060671186074614525}
+{"run": "corrections", "step": 301, "mse": 0.005948698613792658}
+{"run": "corrections", "step": 401, "mse": 0.006271710619330406}
+{"run": "corrections", "step": 501, "mse": 0.007169686257839203}
+{"run": "corrections", "step": 601, "mse": 0.005700759589672089}
+{"run": "corrections", "step": 701, "mse": 0.006586448755115271}
+{"run": "corrections", "step": 801, "mse": 0.004312397912144661}
+{"run": "corrections", "step": 901, "mse": 0.0038053360767662525}
+{"run": "corrections", "step": 1001, "mse": 0.004861587192863226}
+{"run": "corrections", "step": 1101, "mse": 0.004977836273610592}
+{"run": "corrections", "step": 1201, "mse": 0.00604829378426075}
+{"run": "corrections", "step": 1301, "mse": 0.007321497425436974}
+{"run": "corrections", "step": 1400, "mse": 0.020901069045066833}
+Projected BC 3 1.0
+IK 3 1.0
+Projected BC 4 1.0
+IK 4 1.0
+Projected BC 5 1.0
+IK 5 0.967

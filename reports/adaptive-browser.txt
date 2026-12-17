@@ -1,0 +1,20 @@
+Verified integrated workflow http
+http 0 Policy active · Simulation
+http 1 Policy active · Simulation
+http 2 Policy active · Simulation
+http 3 Policy active · Simulation
+http 4 Policy active · Simulation
+http 5 Align · Simulation
+http 6 Moving base · Simulation
+http 7 Probing joint response · Simulation
+http 8 Optimized gait · Simulation
+Verified integrated workflow file
+file 0 Policy active · Recording
+file 1 Policy active · Recording
+file 2 Policy active · Recording
+file 3 Policy active · Recording
+file 4 Policy active · Recording
+file 5 Align · Recording
+file 6 Moving base · Recording
+file 7 Probing joint response · Recording
+file 8 Optimized gait · Recording

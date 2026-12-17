@@ -1,0 +1,11 @@
+0 strong
+1 [data-j]
+2 strong
+3 #train
+4 #s1:not(:empty)
+5 strong
+6 strong
+7 table
+Browser training start/stop HTTP checks
+INFO:     127.0.0.1:48050 - "POST /api/v1/training/start HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48050 - "POST /api/v1/training/stop HTTP/1.1" 200 OK

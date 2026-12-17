@@ -1,0 +1,149 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>AXIOM · Simulation studio</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:22px 4%;max-width:1550px;background:#080f18;color:#dfecf7;font:14px system-ui}header,footer,nav,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid #253446;padding:0 0 19px}b{letter-spacing:5px;font-size:21px}a,em{color:#60e7de;text-decoration:none;font-style:normal}small,label,footer{color:#95adc3;font:12px monospace;line-height:1.7}h1{font-size:25px;font-weight:550;letter-spacing:-.6px;margin:24px 0 16px}nav{margin:0 0 16px}button,select,input{background:#122131;color:#e3f2ff;padding:10px 12px;border:1px solid #2b4255;border-radius:7px;cursor:pointer;font-size:14px}select,input{display:block;width:100%;margin-top:4px}button:hover,.active{border-color:#60e7de;color:#60e7de}main{display:grid;grid-template-columns: minmax(0,1fr) 300px;gap:15px}article,aside{border:1px solid #243647;border-radius:13px;background:#0e1926;overflow:hidden}aside{padding:19px}#stage{height:clamp(370px,52vh,660px);position:relative;touch-action:none;cursor:grab}canvas{display:block}#badge,#help{position:absolute;left:16px;pointer-events:none;background:#0c1620dd;border-radius:5px;padding:7px 10px}#badge{top:14px;color:#ffc26d}#help{bottom:10px}footer{padding:14px;border-top:1px solid #253446;justify-content:space-around}strong{font:22px monospace;color:#f2f7fa;display:block}#run{background:#65e4d8;color:#062025;font-weight:650;flex:1}#stop{color:#ff9991}#choices{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:15px 0}p{font-size:13px;line-height:1.6;color:#abc2d7}hr{border:0;border-bottom:1px solid #29394a;margin:16px 0}#bars div{display:grid;grid-template-columns:35px 1fr 54px;align-items:center;gap:5px;font:12px monospace;margin:8px 0}i{height:6px;background:#22384a;border-radius:4px;overflow:hidden}u{display:block;background:#67d6ec;height:100%}#timeline{padding:0;accent-color:#5ce2db}.foot{margin:16px 0}button:disabled{opacity:.5} [hidden]{display:none!important}@media(max-width:850px){main{grid-template-columns:1fr}body{padding:14px}#stage{height:390px}}
+</style>
+<header><b>△ AXIOM</b><small id=source>MUJOCO &nbsp; / &nbsp; LIVE SIMULATION</small><a href="/" id=lab>Research dashboard ↗</a></header>
+<h1>Simulation studio</h1><nav></nav><main><article><div id=stage><small id=badge>Initializing</small><small id=help>Drag to orbit · Scroll to zoom</small></div><footer><div>SIM TIME<strong id=clock>—</strong></div><div id=metric>GOAL ERROR<strong id=err>—</strong></div><div>CONTACTS<strong id=contacts>—</strong></div><div>STEP<strong id=count>—</strong></div></footer><div style="padding:16px;font:13px/1.7 monospace;overflow:auto;color:#b6cce0" id=insight hidden></div></article>
+<aside><em id=title></em><p id=desc></p>
+<div id=choices><label>Joints<select id=n><option>2<option selected>3<option>4<option>5<option>6<option>7</select></label><label>Trial seed<input type=number min=0 max=99999 id=seed value=1000></label><label>Lock joint<select id=joint></select></label><label>Fault<select id=fault><option value=none>None<option value=weak>Weak drive<option value=friction>Friction<option value=jam>Joint jam<option value=dropout>Signal loss</select></label><label>Link scale<select id=length><option>0.75<option selected>1<option>1.25</select></label><label>Gravity m/s²<select id=gravity><option>9.81<option>3.71<option>1.62<option>0</select></label><label>Perception<select id=vision><option value=false>State<option value=true>RGB</select></label></div>
+<div class=row><button id=run>▶ Run</button><button id=pause>Pause</button><button id=stop>Stop</button></div>
+<input type=range id=timeline min=0 max=0 value=0 aria-label="View recorded frames">
+<small id=hint>Scrub to inspect captured frames</small><hr><small id=units>JOINT COMMANDS</small><div id=bars></div></aside></main>
+<p class=foot>Amber ring marks the goal. The viewer uses simulated geometry and sensor data. Blue bars show positive commands, orange bars show negative commands.</p>
+<script type=module>
+import * as T from '/three.js';
+const archive=null;
+const $=id=>document.getElementById(id),stage=$('stage'),world=new T.Scene(),cam=new T.PerspectiveCamera(39,1,.005,60)
+const renderer=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true})
+renderer.setPixelRatio(Math.min(devicePixelRatio,1.7));stage.append(renderer.domElement);world.background=new T.Color(0x101f30)
+cam.up.set(0,0,1)
+const light=new T.DirectionalLight(0xfff2df,2.5);light.position.set(-1,-2,4);world.add(light,new T.HemisphereLight(0xcceaff,0x8c9bbd,1.8))
+const grid=new T.GridHelper(10,100,0x4c728b,0x233e54);grid.rotation.x=Math.PI/2;world.add(grid)
+const objects=new T.Group();world.add(objects)
+const target=new T.Mesh(new T.TorusGeometry(.035,.004,12,48),new T.MeshBasicMaterial({color:0xffab41}));world.add(target)
+let theta=-1.1,phi=.55,radius=2,center=new T.Vector3(),kind='space',socket,frames=[],paused=false,token=0,idx=-1,pending=false
+function render(){
+cam.position.set(Math.cos(theta)*Math.cos(phi),Math.sin(theta)*Math.cos(phi),Math.sin(phi)).multiplyScalar(radius).add(center);cam.lookAt(center);renderer.render(world,cam)}
+new ResizeObserver(()=>{let w=stage.clientWidth,h=stage.clientHeight;cam.aspect=w/h;cam.updateProjectionMatrix();renderer.setSize(w,h);render()}).observe(stage)
+stage.onpointerdown=e=>stage.setPointerCapture(e.pointerId)
+stage.onpointermove=e=>{if(stage.hasPointerCapture(e.pointerId)){theta-=e.movementX*.01;phi=Math.max(.04,Math.min(1.56,phi+e.movementY*.01));render()}}
+stage.onwheel=e=>{e.preventDefault();radius=Math.min(6,Math.max(.28,radius*Math.exp(e.deltaY*.001)));render()}
+const kinds={
+space:['Spatial arm','Graph policy trained on 3 and 4 joints with gravity compensation. Other joint counts test transfer.'],
+reach:['Planar arm','Shared policy for 2–4 joints. Change the link scale or test unseen arms with 5–7 joints.'],
+recover:['Recovery','Three-joint policy switches to learned predictions when measured movement falls. Try a weak drive.'],
+push:['Push','Contact-trained controller with box feedback. Starts aligned behind the object.'],
+avoid:['Avoid','Waypoint routing around the post. Only the tool tip detects obstacles.'],
+place:['Pick & place','Four slides and friction grips. A scripted stage sequence guides a trained servo policy. RGB uses a simulated camera.'],
+mobile:['Rover arm','Wheel speed control and a learned 3-joint arm track a goal relative to the base.'],
+adaptive:['Adaptive lab','Probe an unfamiliar planar arm, detect a seized actuator and compare possible futures. The arm uses the best predicted first step.'],
+gait:['Quadruped','Eight joints follow a gait optimized by simulation search. Fixed terrain and starting pose.']}
+function mesh([k,a,b,c],i){
+let g
+if(k===2)g=new T.SphereGeometry(a,32,20)
+else if(k===3)g=new T.CapsuleGeometry(a,2*b,10,20).rotateX(Math.PI/2)
+else if(k===5)g=new T.CylinderGeometry(a,a,b*2,40).rotateX(Math.PI/2)
+else g=new T.BoxGeometry(2*a,2*b,2*c)
+let color=k===2?0xffc353:k===5?(kind==='avoid'?0xea6458:0x415369):k===6&&(kind==='push'||kind==='place'&&i===3)?0xe54e46:i%2?0xe1edf5:0x29bcd2
+const obj=new T.Mesh(g,new T.MeshStandardMaterial({color,metalness:.28,roughness:.33}));objects.add(obj)}
+// Cosmetic housings follow the physics transforms and add no collision surfaces.
+const trim=new T.Group();world.add(trim)
+const shell=new T.MeshStandardMaterial({color:0x45637e,metalness:.52,roughness:.32})
+const lightTrim=new T.MeshStandardMaterial({color:0x94eced,metalness:.31,roughness:.4})
+const hub=new T.SphereGeometry(.022,22,14),post=new T.CylinderGeometry(1,1,1,40).rotateX(Math.PI/2)
+function detail(g,m,x,y,z,r,h){let o=new T.Mesh(g,m);o.position.set(x,y,z);o.scale.set(r,r,h);trim.add(o)}
+function housings(f){
+ trim.clear()
+ if(!['space','reach','recover','push','avoid','adaptive'].includes(kind))return
+ let height=kind==='space'?.55:.06
+ detail(post,shell,0,0,.014,.093,.028)
+ detail(post,lightTrim,0,0,.029,.08,.004)
+ detail(post,shell,0,0,height/2,.031,height)
+ for(let j=0;j<f.shape.length;j++){
+  if(f.shape[j][0]!==3)continue
+  let [x,y,z,...r]=f.pose[j],h=f.shape[j][2],dx=x-r[2]*h,dy=y-r[5]*h,dz=z-r[8]*h
+  detail(hub,shell,dx,dy,dz,1.18,1.18)
+  detail(hub,lightTrim,dx,dy,dz+.013,.68,.68)
+ }
+}
+const future=new T.Group();world.add(future)
+const danger=new T.Mesh(new T.CircleGeometry(.052,50),new T.MeshBasicMaterial({color:0xf25b60,transparent:true,opacity:.5,side:T.DoubleSide}))
+world.add(danger);danger.visible=false
+const ghostGeo=new T.CylinderGeometry(.006,.006,1,12)
+const ghostMat=[0x45ffd7,0xb294ff,0xb294ff,0xffcc65].map((color,i)=>new T.MeshBasicMaterial({color,transparent:true,opacity:i===0?.76:i===3?.96:.35}))
+function segment(u,v,i){
+ let a=new T.Vector3(...u,.079),b=new T.Vector3(...v,.079),vec=b.clone().sub(a)
+ if(vec.length()<1e-6)return
+ let mesh=new T.Mesh(ghostGeo,ghostMat[i]);mesh.position.copy(a.lerp(b,.5));mesh.quaternion.setFromUnitVectors(new T.Vector3(0,1,0),vec.clone().normalize());mesh.scale.y=vec.length();future.add(mesh)
+}
+function overlays(f){
+ future.clear();danger.visible=!!f.obstacle
+ $('insight').hidden=kind!=='adaptive'
+ if(kind!=='adaptive')return
+ if(!f.body){$('insight').textContent=f.result||'Discovery · probe '+f.progress+' / '+(4*f.command.length+10)+'   ·   measuring position, motion and torque';return}
+ danger.position.set(...f.obstacle,.059)
+ const g=f.forecast
+ if(g){
+ g.ghosts.forEach((path,i)=>path.forEach((p,j)=>segment(j?path[j-1]:[0,0],p,i)))
+ g.path.slice(1).forEach((v,i)=>segment(g.path[i],v,3))
+ }
+ $('insight').innerHTML='<em>'+f.phase+'</em> &nbsp; Fault injected '+(f.injected?'J'+f.injected:'—')+' &nbsp; Detected '+(f.failed.map(x=>'J'+x).join(', ')||'—')+' &nbsp; Disabled '+(f.masked.map(x=>'J'+x).join(', ')||'—')+'<br>'+
+ (g?'96 forecasts · 0.48 s horizon · predicted work '+g.work.toFixed(2)+' J · first-step error '+(1000*f.forecast_error).toFixed(1)+' mm<br>':'')+
+ '<span style="color:#52ffdb">Selected future</span> &nbsp; <span style="color:#bf9eff">Alternatives</span> &nbsp; <span style="color:#ffbc5e">Tool path</span> &nbsp; <span style="color:#ff8989">Exclusion zone</span><br>'+
+ '<details open><summary>Identified body · dimensions in mm and g</summary><table style="width:100%;text-align:left"><tr><th>Joint<th>Link<th>Mass<th>Gain (Nm/rad)<th>Damping (Nms/rad)</tr>'+f.body.length.map((v,i)=>'<tr><td>J'+(i+1)+'<td>'+(v*1000).toFixed(1)+'<td>'+(1000*f.body.mass[i]).toFixed(1)+'<td>'+f.body.kp[i].toFixed(1)+'<td>'+f.body.drag[i].toFixed(3)+'</tr>').join('')+'</table></details>'
+}
+function jointMenu(){
+ const j=$('joint'),old=+j.value
+ j.innerHTML='<option value="0">None</option>'+Array.from({length:+$('n').value},(_,i)=>'<option value="'+(i+1)+'">J'+(i+1)+'</option>').join('')
+ j.value=Math.min(old,+$('n').value)
+}
+$('n').addEventListener('change',jointMenu)
+
+function show(i){
+let f=frames[i];if(!f)return;idx=i
+if(!objects.children.length)f.shape.forEach(mesh)
+f.pose.forEach(([x,y,z,...r],j)=>{let o=objects.children[j];o.position.set(x,y,z);o.setRotationFromMatrix(new T.Matrix4().set(...r.slice(0,3),0,...r.slice(3,6),0,...r.slice(6),0,0,0,0,1))})
+housings(f);overlays(f);target.visible=!!f.goal;if(f.goal)target.position.set(...f.goal)
+$('badge').textContent=(f.result||f.status)+'  ·  '+(archive?'Recording':i<frames.length-1?'Replay':paused?'Paused':'Simulation')
+$('clock').textContent=f.t.toFixed(2)+' s';$('err').textContent=f.error==null&&f.travel==null?'—':f.error==null?(1000*f.travel).toFixed(0)+' mm':(f.error*1000).toFixed(1)+' mm'
+$('metric').firstChild.nodeValue=f.phase==='Probe'?'CALIBRATION':f.error==null?'BASE X':'GOAL ERROR';$('contacts').textContent=f.contacts;$('count').textContent=i+1
+$('timeline').max=frames.length-1;$('timeline').value=i
+$('bars').innerHTML=f.command.map((v,j)=>'<div>J'+(j+1)+'<i><u style="width:'+Math.min(100,100*Math.abs(v)/(kind==='mobile'&&j<4?2:kind==='gait'?1.5:1))+'%;background:'+(v<0?'#ffaf64':'#62d3f1')+'"></u></i>'+v.toFixed(3)+'</div>').join('')
+render()}
+function stop(){token++;socket?.close();pending=false;paused=true;$('pause').textContent='Resume'}
+function next(t){
+if(t!==token||paused||pending)return
+if(idx<frames.length-1){show(idx+1);schedule(t)}
+else if(socket?.readyState===1){pending=true;socket.send('step')}
+}
+function schedule(t){setTimeout(()=>next(t),kind==='gait'?20:kind==='place'?60:80)}
+function start(){$('pause').disabled=false;
+stop();let t=token;paused=false;$('pause').textContent='Pause';frames=[];idx=-1
+for(let o of objects.children){o.geometry.dispose();o.material.dispose()}objects.clear();trim.clear();future.clear();danger.visible=false;$('insight').hidden=true;$('count').textContent='0';target.visible=false
+let mobile=['gait','mobile'].includes(kind),place=kind==='place'
+center.set(mobile?.33:0,0,kind==='space'?.55:place?.09:.08);radius=place?.93:kind==='space'?2.18:1.94;theta=place?-1.46:-1.1;phi=place?.38:kind==='space'?.46:mobile?.35:1.05;render()
+$('badge').textContent='Starting…';$('units').textContent=mobile?'ACTUATOR TARGETS · rad or rad/s':'NORMALIZED COMMANDS'
+if(archive){frames=archive[kind];next(t);return}
+let args=new URLSearchParams({kind,...Object.fromEntries(['n','fault','length','seed','gravity','vision','joint'].map(k=>[k,$(k).value]))})
+socket=new WebSocket('ws://'+location.host+'/api/v1/physics?'+args)
+socket.onopen=()=>next(t)
+socket.onmessage=e=>{if(t!==token)return;pending=false;let f=JSON.parse(e.data);if(f.error_message){$('badge').textContent=f.error_message;return}
+frames.push(f);if(!paused)show(frames.length-1);if(!f.result)schedule(t)}
+socket.onerror=()=>{if(t===token)$('badge').textContent='Connection failed · check trial settings'}
+}
+function select(k){
+kind=k;$('n').value=k==='adaptive'?7:3;jointMenu();$('joint').value=k==='adaptive'?3:0;let joint=['space','reach'].includes(k)
+$('n').options[0].disabled=k==='space';if(k==='space'&&$('n').value==='2')$('n').value=3
+for(let [id,visible] of Object.entries({n:joint||k==='adaptive',joint:k==='adaptive',seed:k!=='gait',fault:joint||k==='recover',length:k==='reach',gravity:joint||['push','avoid'].includes(k),vision:k==='place'}))$(id).parentElement.hidden=!visible
+$('fault').value=k==='recover'?'weak':'none';$('gravity').value='9.81'
+$('title').textContent=kinds[k][0];$('desc').textContent=kinds[k][1]
+document.querySelectorAll('nav button').forEach(b=>b.className=b.dataset.k===k?'active':'')
+start()}
+for(let [k,[name]] of Object.entries(kinds)){let b=document.createElement('button');b.textContent=name;b.dataset.k=k;b.onclick=()=>select(k);document.querySelector('nav').append(b)}
+$('run').onclick=start;$('stop').onclick=()=>{stop();$('badge').textContent='Stopped';$('pause').disabled=true}
+$('run').addEventListener('click',()=>{$('pause').disabled=false})
+$('pause').onclick=()=>{paused=!paused;$('pause').textContent=paused?'Resume':'Pause';show(idx);if(!paused)next(token)}
+$('timeline').oninput=e=>{paused=true;$('pause').textContent='Resume';show(+e.target.value)}
+if(archive){$('choices').hidden=true;$('source').textContent='MUJOCO / RECORDED TRIALS';$('lab').hidden=true;$('run').textContent='Replay'}
+select('adaptive')
+</script></html>

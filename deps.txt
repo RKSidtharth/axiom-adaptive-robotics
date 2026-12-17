@@ -1,0 +1,11 @@
+numpy==2.3.5
+mujoco==3.3.7
+gymnasium==1.2.2
+torch==2.8.0+cpu
+matplotlib==3.10.8
+fastapi==0.141.1
+uvicorn==0.52.1
+websockets==16.0
+PyYAML==6.0.3
+httpx==0.28.1
+pytest==9.2.0
